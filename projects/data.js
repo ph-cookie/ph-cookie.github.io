@@ -7543,5 +7543,149 @@ window.PROJECTS = [
         "remaining": 2
       }
     }
+  },
+  {
+    "name": "Design Playful App Icons — 遊び心のあるアプリアイコンを設計するAIエージェント用スキル",
+    "url": "https://github.com/chunkithwang/design-playful-app-icons",
+    "summary": "製品の機能からアイコンの題材を決め、4つの画風から1つを選んで、ストアに出せるアプリアイコンの案出しから生成・評価までを進めるAIエージェント用スキル。",
+    "description": "Design Playful App Iconsは、大胆で遊び心のあるアプリアイコンを設計・生成・改善・評価するためのAIエージェント用スキル。テキストのファイルだけで構成され、参考画像を持たず、特定のアーティストやスタジオ、既存のアプリにも頼らない。構図を数値で決めたルール、4つの画風の作り方、色数を絞った配色、小さいサイズでの見え方の評価手順を定め、エージェントが変わっても比較的安定した独自の結果を出せるようにしている。\n製品の機能を「物体＋動作＋感情」の比喩にまとめ、比喩か輪郭が異なる3つの案を作り、製品の意味・輪郭・独自性で採点して最も強い案を選ぶ。画風は平面的な線画のマスコット、柔らかな3Dのキャラクター、グラデーションのシルエット、控えめな立体の記号の4つで、1回の作業では1つだけを使う。画像生成ツールを使える場合はそのまま生成と修正を繰り返し、使えない場合は再現できる生成用プロンプトと構成の仕様を渡す。完成案は1024・180・60・32 pxの4サイズで読み取れるかを確かめ、iOSとAndroid向けの書き出し仕様も出す。\nCodexでは画像の生成まで含めて一通り使える。Claude CodeやCursorでも案出し・プロンプト作成・評価は行えるが、画像を生成できるかは接続している画像ツールによる。ライセンスは指定されていない。",
+    "category": "UI・Webデザイン",
+    "tags": [
+      "アプリアイコン",
+      "アイコンデザイン",
+      "AIエージェント",
+      "スキル",
+      "Codex",
+      "Claude Code"
+    ],
+    "addedAt": "2026-11-11",
+    "checkedAt": "2026-11-11",
+    "environmentVersion": 1,
+    "requirementsStatus": "documented",
+    "environmentDisplay": "compact",
+    "environment": [
+      {
+        "key": "agent",
+        "value": "Codex・Claude Code・CursorなどAgent Skillsを読み込めるAIエージェント",
+        "scope": "basic",
+        "level": "required",
+        "status": "documented",
+        "label": "AIツール",
+        "group": "requirements",
+        "order": 5,
+        "stateLabel": "",
+        "scopeLabel": "",
+        "levelLabel": ""
+      },
+      {
+        "key": "services",
+        "value": "アイコン画像を生成する場合は、エージェントから使える画像生成ツールが必要（ない場合は生成用プロンプトと仕様を出力）",
+        "scope": "画像生成",
+        "level": "required",
+        "status": "documented",
+        "label": "外部サービス",
+        "group": "requirements",
+        "order": 16,
+        "stateLabel": "",
+        "scopeLabel": "",
+        "levelLabel": ""
+      },
+      {
+        "key": "usage",
+        "value": "npx skills add https://github.com/chunkithwang/design-playful-app-icons --skill design-playful-app-icons で導入し（Node.jsが必要。Codexでは付属のインストーラーでも導入可）、$design-playful-app-icons に続けて作りたいアイコンを指示する",
+        "scope": "basic",
+        "level": "info",
+        "status": "documented",
+        "label": "参照方法",
+        "group": "usage",
+        "order": 20,
+        "stateLabel": "",
+        "scopeLabel": "",
+        "levelLabel": ""
+      }
+    ],
+    "related": [
+      {
+        "label": "AIっぽい画面をデザインし直したい",
+        "url": "https://github.com/heydamir/unslop"
+      }
+    ],
+    "sources": [
+      {
+        "label": "公式README",
+        "url": "https://github.com/chunkithwang/design-playful-app-icons/blob/main/README.md"
+      },
+      {
+        "label": "公式README（英語版）",
+        "url": "https://github.com/chunkithwang/design-playful-app-icons/blob/main/README.en.md"
+      },
+      {
+        "label": "スキルの手順書（SKILL.md）",
+        "url": "https://github.com/chunkithwang/design-playful-app-icons/blob/main/skills/design-playful-app-icons/SKILL.md"
+      }
+    ],
+    "presentation": {
+      "groups": [
+        {
+          "key": "requirements",
+          "label": "利用条件",
+          "rows": [
+            {
+              "key": "agent",
+              "value": "Codex・Claude Code・CursorなどAgent Skillsを読み込めるAIエージェント",
+              "scope": "basic",
+              "level": "required",
+              "status": "documented",
+              "label": "AIツール",
+              "group": "requirements",
+              "order": 5,
+              "stateLabel": "",
+              "scopeLabel": "",
+              "levelLabel": ""
+            },
+            {
+              "key": "services",
+              "value": "アイコン画像を生成する場合は、エージェントから使える画像生成ツールが必要（ない場合は生成用プロンプトと仕様を出力）",
+              "scope": "画像生成",
+              "level": "required",
+              "status": "documented",
+              "label": "外部サービス",
+              "group": "requirements",
+              "order": 16,
+              "stateLabel": "",
+              "scopeLabel": "",
+              "levelLabel": ""
+            }
+          ]
+        },
+        {
+          "key": "usage",
+          "label": "利用方法",
+          "rows": [
+            {
+              "key": "usage",
+              "value": "npx skills add https://github.com/chunkithwang/design-playful-app-icons --skill design-playful-app-icons で導入し（Node.jsが必要。Codexでは付属のインストーラーでも導入可）、$design-playful-app-icons に続けて作りたいアイコンを指示する",
+              "scope": "basic",
+              "level": "info",
+              "status": "documented",
+              "label": "参照方法",
+              "group": "usage",
+              "order": 20,
+              "stateLabel": "",
+              "scopeLabel": "",
+              "levelLabel": ""
+            }
+          ]
+        }
+      ],
+      "overview": {
+        "label": "利用条件",
+        "value": "AIツール：Codex・Claude Code・CursorなどAgent Skillsを読み込めるAIエージェント",
+        "lines": [
+          "AIツール：Codex・Claude Code・CursorなどAgent Skillsを読み込めるAIエージェント"
+        ],
+        "remaining": 1
+      }
+    }
   }
 ];
