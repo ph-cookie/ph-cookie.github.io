@@ -7687,5 +7687,150 @@ window.PROJECTS = [
         "remaining": 1
       }
     }
+  },
+  {
+    "name": "Strix — AIエージェントが侵入テストで脆弱性を確かめるツール",
+    "url": "https://github.com/usestrix/strix",
+    "summary": "アプリのコードや公開中のWebアプリ・APIをAIエージェントが実際に攻撃して試し、動く攻撃コード（PoC）で確かめた脆弱性を修正案とともに報告する、オープンソースの侵入テストツール。",
+    "description": "StrixはAIエージェントが攻撃者と同じようにアプリを動かして脆弱性を探し、実際に動く攻撃コード（PoC）で確かめるオープンソースの侵入テストツール。対象は手元のコード、GitHubのリポジトリ、公開中のWebアプリ、OpenAPI・Postmanで定義したAPIで、コードとデプロイ済みのアプリを組み合わせて調べることもできる。偵察・攻撃・検証を役割の違う複数のエージェントが分担し、見つけた内容を共有しながら進める。\nエージェントはHTTP通信の傍受と書き換え（Caido）、ブラウザの自動操作、シェル、Pythonの実行環境、静的・動的解析などを使い、アクセス制御の不備、各種インジェクション、SSRF、XSS、業務ロジックの欠陥、認証・セッションの問題など、OWASP Top 10を含む脆弱性を調べる。見つけた脆弱性はCVSSの評価とOWASPの分類を付けて記録し、修正パッチや報告書も作れる。結果は手元のWeb画面（strix view）で確認できる。画面を使わないモードもあり、GitHub Actionsでプルリクエストごとに検査し、脆弱性が見つかれば失敗にして止められる。Claude Code・Cursor・Codex向けのスキルも用意している。\nオープンソース版は無料で、Dockerと利用者自身のLLMのAPIキーを使って手元で動かす。ChatGPT Plus・Proの契約で動かす方法もある。ほかにクラウド版（Strix Cloud）と企業向けの版も提供している。開発者は、自分が所有するか書面で明確に許可を得たシステムだけを、合意した範囲で検査するよう求めており、無断の検査は多くの国で違法になるとしている。Apache License 2.0で公開。",
+    "category": "セキュリティ",
+    "tags": [
+      "侵入テスト",
+      "脆弱性診断",
+      "AIエージェント",
+      "Docker",
+      "GitHub Actions",
+      "Apache-2.0"
+    ],
+    "addedAt": "2026-11-14",
+    "checkedAt": "2026-11-14",
+    "environmentVersion": 1,
+    "requirementsStatus": "documented",
+    "environmentDisplay": "compact",
+    "environment": [
+      {
+        "key": "dependencies",
+        "value": "Docker（起動しておく）。初回の実行時に検査用のDockerイメージを自動で取得",
+        "scope": "basic",
+        "level": "required",
+        "status": "documented",
+        "label": "必要ソフト",
+        "group": "requirements",
+        "order": 7,
+        "stateLabel": "",
+        "scopeLabel": "",
+        "levelLabel": ""
+      },
+      {
+        "key": "api",
+        "value": "OpenAI・Anthropic・Googleなど対応するLLMのAPIキー（ChatGPT Plus・Proの契約やローカルのモデルも指定可）",
+        "scope": "basic",
+        "level": "required",
+        "status": "documented",
+        "label": "接続条件",
+        "group": "requirements",
+        "order": 8,
+        "stateLabel": "",
+        "scopeLabel": "",
+        "levelLabel": ""
+      },
+      {
+        "key": "usage",
+        "value": "curl -sSL https://strix.ai/install | bash で導入し、strix --target に対象のフォルダ・リポジトリ・URLを指定して検査を始める",
+        "scope": "basic",
+        "level": "info",
+        "status": "documented",
+        "label": "参照方法",
+        "group": "usage",
+        "order": 20,
+        "stateLabel": "",
+        "scopeLabel": "",
+        "levelLabel": ""
+      }
+    ],
+    "related": [
+      {
+        "label": "Claude Codeでコードの脆弱性を調べて直したい",
+        "url": "https://github.com/anthropics/claude-plugins-official"
+      }
+    ],
+    "sources": [
+      {
+        "label": "公式README",
+        "url": "https://github.com/usestrix/strix/blob/main/README.md"
+      },
+      {
+        "label": "対応するLLMの一覧",
+        "url": "https://docs.strix.ai/llm-providers/overview"
+      },
+      {
+        "label": "Apache-2.0ライセンス",
+        "url": "https://github.com/usestrix/strix/blob/main/LICENSE"
+      }
+    ],
+    "presentation": {
+      "groups": [
+        {
+          "key": "requirements",
+          "label": "利用条件",
+          "rows": [
+            {
+              "key": "dependencies",
+              "value": "Docker（起動しておく）。初回の実行時に検査用のDockerイメージを自動で取得",
+              "scope": "basic",
+              "level": "required",
+              "status": "documented",
+              "label": "必要ソフト",
+              "group": "requirements",
+              "order": 7,
+              "stateLabel": "",
+              "scopeLabel": "",
+              "levelLabel": ""
+            },
+            {
+              "key": "api",
+              "value": "OpenAI・Anthropic・Googleなど対応するLLMのAPIキー（ChatGPT Plus・Proの契約やローカルのモデルも指定可）",
+              "scope": "basic",
+              "level": "required",
+              "status": "documented",
+              "label": "接続条件",
+              "group": "requirements",
+              "order": 8,
+              "stateLabel": "",
+              "scopeLabel": "",
+              "levelLabel": ""
+            }
+          ]
+        },
+        {
+          "key": "usage",
+          "label": "利用方法",
+          "rows": [
+            {
+              "key": "usage",
+              "value": "curl -sSL https://strix.ai/install | bash で導入し、strix --target に対象のフォルダ・リポジトリ・URLを指定して検査を始める",
+              "scope": "basic",
+              "level": "info",
+              "status": "documented",
+              "label": "参照方法",
+              "group": "usage",
+              "order": 20,
+              "stateLabel": "",
+              "scopeLabel": "",
+              "levelLabel": ""
+            }
+          ]
+        }
+      ],
+      "overview": {
+        "label": "利用条件",
+        "value": "必要ソフト：Docker（起動しておく）。初回の実行時に検査用のDockerイメージを自動で取得 ／ 接続条件：OpenAI・Anthropic・Googleなど対応するLLMのAPIキー（ChatGPT Plus・Proの契約やローカルのモデルも指定可）",
+        "lines": [
+          "必要ソフト：Docker（起動しておく）。初回の実行時に検査用のDockerイメージを自動で取得",
+          "接続条件：OpenAI・Anthropic・Googleなど対応するLLMのAPIキー（ChatGPT Plus・Proの契約やローカルのモデルも指定可）"
+        ],
+        "remaining": 0
+      }
+    }
   }
 ];
