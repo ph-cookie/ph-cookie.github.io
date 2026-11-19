@@ -7832,5 +7832,184 @@ window.PROJECTS = [
         "remaining": 0
       }
     }
+  },
+  {
+    "name": "PaperOrchestra — 研究のアイデアと実験記録から論文の原稿を書くマルチエージェント",
+    "url": "https://github.com/google-research/paper-orchestra",
+    "summary": "研究のアイデアと実験記録を渡すと、複数のAIエージェントが構成・先行研究の調査・本文・図を分担し、学会のテンプレートに沿ったLaTeX原稿にまとめるフレームワーク。",
+    "description": "PaperOrchestraはAI分野の研究論文の執筆を自動化するマルチエージェントのフレームワーク。Google Cloud AI Researchの研究チームが公開した。決まった形式のない執筆前の材料（研究のアイデアと実験記録）を、先行研究のまとめと図を含む、投稿できる形のLaTeX原稿に変換する。同名の論文（arXiv:2604.05018）の実装。\n構成案の作成、先行研究の調査、各節の執筆、内容の見直し、図の作成を、それぞれ専用のエージェントが担当する。先行研究はSemantic Scholarで検索し、関連の強いものを選んで本文に組み込む。図の作成を有効にすると、実験結果のグラフをコードから生成し、概念図も入れられる。原稿は対象の学会のLaTeXテンプレートに沿って作り、CVPR 2025とICLR 2025のテンプレートが付属する。フォルダを追加すれば別のテンプレートも使える。コマンドラインのほか、ブラウザで操作するStreamlitのデモもある。生成した論文や先行研究の節の質、引用の一致度を自動で評価するスクリプトも含む。\n標準ではGeminiのモデル（gemini-3.1-pro-preview）を使い、OpenAIのモデルも指定できる。論文の生成に使ったデータセットはリポジトリに含まれておらず、後日別に公開する予定とされている。Googleの公式製品ではない。Apache License 2.0で公開。",
+    "category": "文書作成・推敲",
+    "tags": [
+      "論文執筆",
+      "マルチエージェント",
+      "LaTeX",
+      "Gemini",
+      "Python",
+      "Apache-2.0"
+    ],
+    "addedAt": "2026-11-19",
+    "checkedAt": "2026-11-19",
+    "environmentVersion": 1,
+    "requirementsStatus": "documented",
+    "environmentDisplay": "compact",
+    "environment": [
+      {
+        "key": "runtime",
+        "value": "Python 3.11（Conda環境を推奨）",
+        "scope": "basic",
+        "level": "required",
+        "status": "documented",
+        "label": "実行環境",
+        "group": "requirements",
+        "order": 6,
+        "stateLabel": "",
+        "scopeLabel": "",
+        "levelLabel": ""
+      },
+      {
+        "key": "api",
+        "value": "GeminiのAPIキーまたはVertex AIのプロジェクト。OpenAIのモデルを使う場合はOpenAIのAPIキー。Semantic ScholarのAPIキーも設定できる",
+        "scope": "basic",
+        "level": "required",
+        "status": "documented",
+        "label": "接続条件",
+        "group": "requirements",
+        "order": 8,
+        "stateLabel": "",
+        "scopeLabel": "",
+        "levelLabel": ""
+      },
+      {
+        "key": "dependencies",
+        "value": "原稿をPDFにする処理でpdflatexを呼び出すため、TeX環境が必要（READMEには記載なし。コードで確認）",
+        "scope": "PDFの作成",
+        "level": "required",
+        "status": "documented",
+        "label": "必要ソフト",
+        "group": "requirements",
+        "order": 7,
+        "stateLabel": "",
+        "scopeLabel": "",
+        "levelLabel": ""
+      },
+      {
+        "key": "usage",
+        "value": "python paper_writing_cli.py --raw_materials_dir 材料のフォルダ --latex_template_dir templates/cvpr2025 で実行する。streamlit run frontend/app.py でデモ画面も起動できる",
+        "scope": "basic",
+        "level": "info",
+        "status": "documented",
+        "label": "参照方法",
+        "group": "usage",
+        "order": 20,
+        "stateLabel": "",
+        "scopeLabel": "",
+        "levelLabel": ""
+      }
+    ],
+    "related": [
+      {
+        "label": "論文や先行研究を原文で集めたい",
+        "url": "https://github.com/MaryCache/imozuru"
+      }
+    ],
+    "sources": [
+      {
+        "label": "公式README",
+        "url": "https://github.com/google-research/paper-orchestra/blob/main/README.md"
+      },
+      {
+        "label": "コマンドラインの既定値（paper_writing_cli.py）",
+        "url": "https://github.com/google-research/paper-orchestra/blob/main/paper_writing_cli.py"
+      },
+      {
+        "label": "PDFの作成処理（utils/pdf_utils.py）",
+        "url": "https://github.com/google-research/paper-orchestra/blob/main/utils/pdf_utils.py"
+      },
+      {
+        "label": "デモ画面の説明（frontend/README.md）",
+        "url": "https://github.com/google-research/paper-orchestra/blob/main/frontend/README.md"
+      },
+      {
+        "label": "Apache-2.0ライセンス",
+        "url": "https://github.com/google-research/paper-orchestra/blob/main/LICENSE"
+      }
+    ],
+    "presentation": {
+      "groups": [
+        {
+          "key": "requirements",
+          "label": "利用条件",
+          "rows": [
+            {
+              "key": "runtime",
+              "value": "Python 3.11（Conda環境を推奨）",
+              "scope": "basic",
+              "level": "required",
+              "status": "documented",
+              "label": "実行環境",
+              "group": "requirements",
+              "order": 6,
+              "stateLabel": "",
+              "scopeLabel": "",
+              "levelLabel": ""
+            },
+            {
+              "key": "api",
+              "value": "GeminiのAPIキーまたはVertex AIのプロジェクト。OpenAIのモデルを使う場合はOpenAIのAPIキー。Semantic ScholarのAPIキーも設定できる",
+              "scope": "basic",
+              "level": "required",
+              "status": "documented",
+              "label": "接続条件",
+              "group": "requirements",
+              "order": 8,
+              "stateLabel": "",
+              "scopeLabel": "",
+              "levelLabel": ""
+            },
+            {
+              "key": "dependencies",
+              "value": "原稿をPDFにする処理でpdflatexを呼び出すため、TeX環境が必要（READMEには記載なし。コードで確認）",
+              "scope": "PDFの作成",
+              "level": "required",
+              "status": "documented",
+              "label": "必要ソフト",
+              "group": "requirements",
+              "order": 7,
+              "stateLabel": "",
+              "scopeLabel": "",
+              "levelLabel": ""
+            }
+          ]
+        },
+        {
+          "key": "usage",
+          "label": "利用方法",
+          "rows": [
+            {
+              "key": "usage",
+              "value": "python paper_writing_cli.py --raw_materials_dir 材料のフォルダ --latex_template_dir templates/cvpr2025 で実行する。streamlit run frontend/app.py でデモ画面も起動できる",
+              "scope": "basic",
+              "level": "info",
+              "status": "documented",
+              "label": "参照方法",
+              "group": "usage",
+              "order": 20,
+              "stateLabel": "",
+              "scopeLabel": "",
+              "levelLabel": ""
+            }
+          ]
+        }
+      ],
+      "overview": {
+        "label": "利用条件",
+        "value": "実行環境：Python 3.11（Conda環境を推奨） ／ 接続条件：GeminiのAPIキーまたはVertex AIのプロジェクト。OpenAIのモデルを使う場合はOpenAIのAPIキー。Semantic ScholarのAPIキーも設定できる",
+        "lines": [
+          "実行環境：Python 3.11（Conda環境を推奨）",
+          "接続条件：GeminiのAPIキーまたはVertex AIのプロジェクト。OpenAIのモデルを使う場合はOpenAIのAPIキー。Semantic ScholarのAPIキーも設定できる"
+        ],
+        "remaining": 1
+      }
+    }
   }
 ];
