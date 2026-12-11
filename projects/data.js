@@ -8350,5 +8350,143 @@ window.PROJECTS = [
         "remaining": 1
       }
     }
+  },
+  {
+    "name": "TailRemote — ブラウザから操作できる小さなリモートデスクトップ",
+    "url": "https://github.com/LewisOrton/tailremote",
+    "summary": "MacやWindowsに約0.5MBのホストを入れると、別の端末のブラウザから画面を見て操作できるリモートデスクトップ。Tailscaleなどでつないだ端末どうしを直接結ぶ。",
+    "description": "TailRemoteはMacやWindowsの画面を別の端末のブラウザから操作できるリモートデスクトップ。操作される側に入れるホストアプリは約0.5MBで、操作する側に専用のアプリは要らない。PC、iPad、スマートフォンのブラウザでURLを開くか、ホストの画面に出るQRコードを読み取ると接続できる。\n通信はTailscaleのネットワーク（tailnet）か、同じLANやVPN（Headscale、NetBird、ZeroTier、WireGuardなど）の中で端末どうしを直接つなぐ。開発元の中継サーバーやアカウントは使わない。映像はハードウェアエンコードしたHEVCまたはH.264で送り、最大120fpsに対応する。WebRTCの処理をC言語で独自に実装し、ホストを小さくしている。Macでは画面をつないでいない状態でも仮想ディスプレイを作れ、Windowsではオープンソースの仮想ディスプレイドライバーを導入できる。ロック画面やUACの入力にも対応する。tailremoteコマンドでホストの起動や状態の確認ができ、AIエージェント向けの手順書（SKILL.md）も用意されている。\nLinuxのホストは今後対応する予定。HDR、4:4:4の色形式、ゲームパッドには対応しない。外部からのプルリクエストは受け付けておらず、不具合の報告や提案はIssueで受け付けている。AGPL-3.0で公開。",
+    "category": "PC環境管理",
+    "tags": [
+      "リモートデスクトップ",
+      "Tailscale",
+      "WebRTC",
+      "macOS",
+      "Windows",
+      "AGPL-3.0"
+    ],
+    "addedAt": "2026-12-11",
+    "checkedAt": "2026-12-11",
+    "environmentVersion": 1,
+    "requirementsStatus": "documented",
+    "environmentDisplay": "compact",
+    "environment": [
+      {
+        "key": "platform",
+        "value": "ホストはmacOS 13以降（Apple Silicon）またはWindows 10・11（x64）。macOSでは画面収録とアクセシビリティの許可が必要",
+        "scope": "basic",
+        "level": "required",
+        "status": "documented",
+        "label": "OS・CPU",
+        "group": "requirements",
+        "order": 0,
+        "stateLabel": "",
+        "scopeLabel": "",
+        "levelLabel": ""
+      },
+      {
+        "key": "browser",
+        "value": "操作する側はブラウザだけでよい。Tailscaleモードでは、操作する端末もtailnetにつないでおく",
+        "scope": "basic",
+        "level": "required",
+        "status": "documented",
+        "label": "ブラウザ",
+        "group": "requirements",
+        "order": 3,
+        "stateLabel": "",
+        "scopeLabel": "",
+        "levelLabel": ""
+      },
+      {
+        "key": "services",
+        "value": "Tailscaleで管理コンソールからHTTPS証明書を有効にする。Tailscaleを使わない場合はLAN・VPNモードに切り替える",
+        "scope": "basic",
+        "level": "required",
+        "status": "documented",
+        "label": "外部サービス",
+        "group": "requirements",
+        "order": 16,
+        "stateLabel": "",
+        "scopeLabel": "",
+        "levelLabel": ""
+      }
+    ],
+    "related": [],
+    "sources": [
+      {
+        "label": "公式README（日本語）",
+        "url": "https://github.com/LewisOrton/tailremote/blob/main/docs/i18n/README.ja.md"
+      },
+      {
+        "label": "エージェント向けの導入手順（SKILL.md）",
+        "url": "https://github.com/LewisOrton/tailremote/blob/main/SKILL.md"
+      },
+      {
+        "label": "公式サイト",
+        "url": "https://tailremote.com/ja"
+      },
+      {
+        "label": "AGPL-3.0ライセンス",
+        "url": "https://github.com/LewisOrton/tailremote/blob/main/LICENSE"
+      }
+    ],
+    "presentation": {
+      "groups": [
+        {
+          "key": "requirements",
+          "label": "利用条件",
+          "rows": [
+            {
+              "key": "platform",
+              "value": "ホストはmacOS 13以降（Apple Silicon）またはWindows 10・11（x64）。macOSでは画面収録とアクセシビリティの許可が必要",
+              "scope": "basic",
+              "level": "required",
+              "status": "documented",
+              "label": "OS・CPU",
+              "group": "requirements",
+              "order": 0,
+              "stateLabel": "",
+              "scopeLabel": "",
+              "levelLabel": ""
+            },
+            {
+              "key": "browser",
+              "value": "操作する側はブラウザだけでよい。Tailscaleモードでは、操作する端末もtailnetにつないでおく",
+              "scope": "basic",
+              "level": "required",
+              "status": "documented",
+              "label": "ブラウザ",
+              "group": "requirements",
+              "order": 3,
+              "stateLabel": "",
+              "scopeLabel": "",
+              "levelLabel": ""
+            },
+            {
+              "key": "services",
+              "value": "Tailscaleで管理コンソールからHTTPS証明書を有効にする。Tailscaleを使わない場合はLAN・VPNモードに切り替える",
+              "scope": "basic",
+              "level": "required",
+              "status": "documented",
+              "label": "外部サービス",
+              "group": "requirements",
+              "order": 16,
+              "stateLabel": "",
+              "scopeLabel": "",
+              "levelLabel": ""
+            }
+          ]
+        }
+      ],
+      "overview": {
+        "label": "利用条件",
+        "value": "OS・CPU：ホストはmacOS 13以降（Apple Silicon）またはWindows 10・11（x64）。macOSでは画面収録とアクセシビリティの許可が必要 ／ ブラウザ：操作する側はブラウザだけでよい。Tailscaleモードでは、操作する端末もtailnetにつないでおく",
+        "lines": [
+          "OS・CPU：ホストはmacOS 13以降（Apple Silicon）またはWindows 10・11（x64）。macOSでは画面収録とアクセシビリティの許可が必要",
+          "ブラウザ：操作する側はブラウザだけでよい。Tailscaleモードでは、操作する端末もtailnetにつないでおく"
+        ],
+        "remaining": 1
+      }
+    }
   }
 ];
