@@ -8011,5 +8011,206 @@ window.PROJECTS = [
         "remaining": 1
       }
     }
+  },
+  {
+    "name": "Live2D Forge — 1枚の立ち絵からブラウザで動く2Dアバターを作るツール",
+    "url": "https://github.com/pengx17/live2d-forge",
+    "summary": "アニメ調の立ち絵1枚を部位ごとのレイヤーに分けたPSDにし、ブラウザで動く2Dアバターのファイル（.k2d）に変換するコマンドラインツール。",
+    "description": "Live2D Forgeはアニメ調のイラストや立ち絵1枚から、Live2Dのように動く2Dアバターを作るコマンドラインツール。入力した画像を目・髪・口などのレイヤーに分けて2KサイズのPSDにし、動きの設定を加えて1つの.k2dファイル（1.2〜2.0MB程度）にまとめる。.k2dはWebGPUに対応したブラウザで再生でき、視線の移動、口パク、髪の揺れ、Webカメラを使った顔の追跡に対応する。出力はLive2D公式のCubism形式ではなく独自の形式で、付属のプレイヤーで再生する。\nレイヤーの分け方は2種類ある。nb3はGeminiの画像モデルを使う方式で、GPUは要らないがGeminiのAPIキーが必要になる。seethroughは分割用のモデルを手元のGPU（VRAM 24GB）かGoogle Colabの無料GPUで動かす方式で、APIの料金はかからない。作ったPSDは画素と形状の自動検査で継ぎ目や重なり順の崩れを調べ、AIによる画像の確認も組み合わせられる。\n本体はPionという言語で書かれ、1つの実行ファイルとして配布されている。PythonやJavaは要らない。公開サイトで処理の流れの説明とブラウザで動く見本を見られる。MITライセンスで公開。",
+    "category": "アバター制作",
+    "tags": [
+      "Live2D",
+      "2Dアバター",
+      "WebGPU",
+      "PSD",
+      "Gemini",
+      "MIT"
+    ],
+    "addedAt": "2026-12-11",
+    "checkedAt": "2026-12-11",
+    "environmentVersion": 1,
+    "requirementsStatus": "documented",
+    "environmentDisplay": "compact",
+    "environment": [
+      {
+        "key": "platform",
+        "value": "macOS（Apple Silicon）、Linux（x86_64・arm64）。配布されている実行ファイルの対象",
+        "scope": "basic",
+        "level": "required",
+        "status": "documented",
+        "label": "OS・CPU",
+        "group": "requirements",
+        "order": 0,
+        "stateLabel": "",
+        "scopeLabel": "",
+        "levelLabel": ""
+      },
+      {
+        "key": "browser",
+        "value": "作ったアバターの再生にはWebGPUに対応したブラウザが必要",
+        "scope": "basic",
+        "level": "required",
+        "status": "documented",
+        "label": "ブラウザ",
+        "group": "requirements",
+        "order": 3,
+        "stateLabel": "",
+        "scopeLabel": "",
+        "levelLabel": ""
+      },
+      {
+        "key": "api",
+        "value": "nb3方式ではGeminiのAPIキーが必要",
+        "scope": "nb3方式",
+        "level": "required",
+        "status": "documented",
+        "label": "接続条件",
+        "group": "requirements",
+        "order": 8,
+        "stateLabel": "",
+        "scopeLabel": "",
+        "levelLabel": ""
+      },
+      {
+        "key": "gpu",
+        "value": "seethrough方式ではVRAM 24GBのGPUか、Google Colabの無料GPU（T4）",
+        "scope": "seethrough方式",
+        "level": "required",
+        "status": "documented",
+        "label": "GPU",
+        "group": "requirements",
+        "order": 14,
+        "stateLabel": "",
+        "scopeLabel": "",
+        "levelLabel": ""
+      },
+      {
+        "key": "usage",
+        "value": "live2d-forge run portrait.png -o avatar.k2d --backend nb3 で、1枚の画像から.k2dまで作る",
+        "scope": "basic",
+        "level": "info",
+        "status": "documented",
+        "label": "参照方法",
+        "group": "usage",
+        "order": 20,
+        "stateLabel": "",
+        "scopeLabel": "",
+        "levelLabel": ""
+      }
+    ],
+    "related": [
+      {
+        "label": "プレビューを見ながら調整して配信に使いたい",
+        "url": "https://github.com/shinshin86/mesh-avatar-studio"
+      }
+    ],
+    "sources": [
+      {
+        "label": "公式README",
+        "url": "https://github.com/pengx17/live2d-forge/blob/main/README.md"
+      },
+      {
+        "label": "GitHub Releases（v0.1.0）",
+        "url": "https://github.com/pengx17/live2d-forge/releases/tag/v0.1.0"
+      },
+      {
+        "label": "処理の流れの説明と見本",
+        "url": "https://live2d-workflow.pages.dev"
+      },
+      {
+        "label": "MITライセンス",
+        "url": "https://github.com/pengx17/live2d-forge/blob/main/LICENSE"
+      }
+    ],
+    "presentation": {
+      "groups": [
+        {
+          "key": "requirements",
+          "label": "利用条件",
+          "rows": [
+            {
+              "key": "platform",
+              "value": "macOS（Apple Silicon）、Linux（x86_64・arm64）。配布されている実行ファイルの対象",
+              "scope": "basic",
+              "level": "required",
+              "status": "documented",
+              "label": "OS・CPU",
+              "group": "requirements",
+              "order": 0,
+              "stateLabel": "",
+              "scopeLabel": "",
+              "levelLabel": ""
+            },
+            {
+              "key": "browser",
+              "value": "作ったアバターの再生にはWebGPUに対応したブラウザが必要",
+              "scope": "basic",
+              "level": "required",
+              "status": "documented",
+              "label": "ブラウザ",
+              "group": "requirements",
+              "order": 3,
+              "stateLabel": "",
+              "scopeLabel": "",
+              "levelLabel": ""
+            },
+            {
+              "key": "api",
+              "value": "nb3方式ではGeminiのAPIキーが必要",
+              "scope": "nb3方式",
+              "level": "required",
+              "status": "documented",
+              "label": "接続条件",
+              "group": "requirements",
+              "order": 8,
+              "stateLabel": "",
+              "scopeLabel": "",
+              "levelLabel": ""
+            },
+            {
+              "key": "gpu",
+              "value": "seethrough方式ではVRAM 24GBのGPUか、Google Colabの無料GPU（T4）",
+              "scope": "seethrough方式",
+              "level": "required",
+              "status": "documented",
+              "label": "GPU",
+              "group": "requirements",
+              "order": 14,
+              "stateLabel": "",
+              "scopeLabel": "",
+              "levelLabel": ""
+            }
+          ]
+        },
+        {
+          "key": "usage",
+          "label": "利用方法",
+          "rows": [
+            {
+              "key": "usage",
+              "value": "live2d-forge run portrait.png -o avatar.k2d --backend nb3 で、1枚の画像から.k2dまで作る",
+              "scope": "basic",
+              "level": "info",
+              "status": "documented",
+              "label": "参照方法",
+              "group": "usage",
+              "order": 20,
+              "stateLabel": "",
+              "scopeLabel": "",
+              "levelLabel": ""
+            }
+          ]
+        }
+      ],
+      "overview": {
+        "label": "利用条件",
+        "value": "OS・CPU：macOS（Apple Silicon）、Linux（x86_64・arm64）。配布されている実行ファイルの対象 ／ ブラウザ：作ったアバターの再生にはWebGPUに対応したブラウザが必要",
+        "lines": [
+          "OS・CPU：macOS（Apple Silicon）、Linux（x86_64・arm64）。配布されている実行ファイルの対象",
+          "ブラウザ：作ったアバターの再生にはWebGPUに対応したブラウザが必要"
+        ],
+        "remaining": 2
+      }
+    }
   }
 ];
