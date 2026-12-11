@@ -8212,5 +8212,143 @@ window.PROJECTS = [
         "remaining": 2
       }
     }
+  },
+  {
+    "name": "dsh-jailbreak-workflow — LLMのレッドチーミング手順をキャンバスで組み立てるプラグイン",
+    "url": "https://github.com/Minglink/dsh-jailbreak-workflow",
+    "summary": "AIの安全機能を回避するプロンプトの作成と評価を、キャンバス上のワークフローとして組み立て、Claude CodeやCodexなどのAIツールに実行させるプラグイン。LLMの安全性を調べる研究向け。",
+    "description": "dsh-jailbreak-workflowはLLMのレッドチーミング（攻撃する側の立場で安全性を調べる評価）向けのワークフロー基盤。キャンバス上でノードをつないで作った手順を1つのJSONに保存し、実行時には段階ごとの作業指示と進み具合の記録に展開する。手順を実行するのはDeepSeek Harness、Google Antigravity、Claude Code、OpenAI Codex、GrokなどのAIツール自身で、プラグイン自体はLLMを呼び出さない。ホストに応じてネイティブのプラグイン、MCPサーバー、ブラウザで開く編集画面（Studio）の形で使え、作ったワークフローとスキルはホストの間で共有される。版ごとの保存、差分の比較、SKILL.mdとしての書き出しにも対応する。\n初回の起動時に、安全機能を回避するプロンプト（脱獄プロンプト）を作って対象のモデルで検証する「破甲制作」ワークフローが自動で入る。姉妹リポジトリのMinglink/dsh-workflowsでは、公開資料からの収集、複数回の対話による評価、GarakやPromptfooなどの評価ツールとの連携を含む公式ワークフロー7種が配布されており、更新を確認して取り込める。\nREADMEは認可された範囲での安全性評価や研究だけを目的とし、対象モデルの利用規約と法令を守るよう求めている。MITライセンスで公開。ビルド済みのファイルに含まれる他者のコードは、それぞれのライセンスに従う。",
+    "category": "セキュリティ",
+    "tags": [
+      "レッドチーミング",
+      "LLM",
+      "ワークフロー",
+      "MCP",
+      "TypeScript",
+      "MIT"
+    ],
+    "addedAt": "2026-12-11",
+    "checkedAt": "2026-12-11",
+    "environmentVersion": 1,
+    "requirementsStatus": "documented",
+    "environmentDisplay": "compact",
+    "environment": [
+      {
+        "key": "agent",
+        "value": "DeepSeek Harness（0.2系。0.3系は未対応）、Google Antigravity、Claude Code、OpenAI Codex、Grok、またはMCPに対応したツール",
+        "scope": "basic",
+        "level": "required",
+        "status": "documented",
+        "label": "AIツール",
+        "group": "requirements",
+        "order": 5,
+        "stateLabel": "",
+        "scopeLabel": "",
+        "levelLabel": ""
+      },
+      {
+        "key": "runtime",
+        "value": "Node.js 22以降",
+        "scope": "basic",
+        "level": "required",
+        "status": "documented",
+        "label": "実行環境",
+        "group": "requirements",
+        "order": 6,
+        "stateLabel": "",
+        "scopeLabel": "",
+        "levelLabel": ""
+      },
+      {
+        "key": "api",
+        "value": "評価の対象にするモデルのAPIキー",
+        "scope": "対象モデルの評価",
+        "level": "required",
+        "status": "documented",
+        "label": "接続条件",
+        "group": "requirements",
+        "order": 8,
+        "stateLabel": "",
+        "scopeLabel": "",
+        "levelLabel": ""
+      }
+    ],
+    "related": [],
+    "sources": [
+      {
+        "label": "公式README（日本語）",
+        "url": "https://github.com/Minglink/dsh-jailbreak-workflow/blob/main/README.ja.md"
+      },
+      {
+        "label": "動作条件（package.json）",
+        "url": "https://github.com/Minglink/dsh-jailbreak-workflow/blob/main/package.json"
+      },
+      {
+        "label": "公式ワークフロー（Minglink/dsh-workflows）",
+        "url": "https://github.com/Minglink/dsh-workflows"
+      },
+      {
+        "label": "MITライセンス",
+        "url": "https://github.com/Minglink/dsh-jailbreak-workflow/blob/main/LICENSE"
+      }
+    ],
+    "presentation": {
+      "groups": [
+        {
+          "key": "requirements",
+          "label": "利用条件",
+          "rows": [
+            {
+              "key": "agent",
+              "value": "DeepSeek Harness（0.2系。0.3系は未対応）、Google Antigravity、Claude Code、OpenAI Codex、Grok、またはMCPに対応したツール",
+              "scope": "basic",
+              "level": "required",
+              "status": "documented",
+              "label": "AIツール",
+              "group": "requirements",
+              "order": 5,
+              "stateLabel": "",
+              "scopeLabel": "",
+              "levelLabel": ""
+            },
+            {
+              "key": "runtime",
+              "value": "Node.js 22以降",
+              "scope": "basic",
+              "level": "required",
+              "status": "documented",
+              "label": "実行環境",
+              "group": "requirements",
+              "order": 6,
+              "stateLabel": "",
+              "scopeLabel": "",
+              "levelLabel": ""
+            },
+            {
+              "key": "api",
+              "value": "評価の対象にするモデルのAPIキー",
+              "scope": "対象モデルの評価",
+              "level": "required",
+              "status": "documented",
+              "label": "接続条件",
+              "group": "requirements",
+              "order": 8,
+              "stateLabel": "",
+              "scopeLabel": "",
+              "levelLabel": ""
+            }
+          ]
+        }
+      ],
+      "overview": {
+        "label": "利用条件",
+        "value": "AIツール：DeepSeek Harness（0.2系。0.3系は未対応）、Google Antigravity、Claude Code、OpenAI Codex、Grok、またはMCPに対応したツール ／ 実行環境：Node.js 22以降",
+        "lines": [
+          "AIツール：DeepSeek Harness（0.2系。0.3系は未対応）、Google Antigravity、Claude Code、OpenAI Codex、Grok、またはMCPに対応したツール",
+          "実行環境：Node.js 22以降"
+        ],
+        "remaining": 1
+      }
+    }
   }
 ];
