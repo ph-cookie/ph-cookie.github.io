@@ -8604,5 +8604,196 @@ window.PROJECTS = [
         "remaining": 0
       }
     }
+  },
+  {
+    "name": "GPT-SoVITS — 短い音声サンプルから声を再現する音声合成ツール",
+    "url": "https://github.com/bilibili/GPT-SoVITS",
+    "summary": "5秒の音声サンプルから、その声でテキストを読み上げる音声合成（TTS）ツール。1分ほどの音声で追加学習すると、声の再現度を上げられる。",
+    "description": "GPT-SoVITSは少ない音声データで特定の声を再現する音声合成とモデルの学習を、ブラウザで開く画面（WebUI）から行うツール。5秒の音声サンプルを参照するだけで、その声でテキストを読み上げられる。1分ほどの学習データでモデルを追加学習すると、声の似かたと自然さが上がる。対応言語は英語、日本語、韓国語、広東語、中国語で、学習に使った言語と違う言語でも読み上げられる。\n学習データを準備する機能もWebUIにまとまっている。音声と伴奏（BGMなど）の分離、音声の自動分割、ノイズ除去、音声認識による文字起こしとその校正ができる。モデルにはv1からv4、v2Proなどの版があり、版ごとに音質や必要なGPUメモリが異なる。Windows向けには、展開してすぐ起動できる統合パッケージが用意されている。Dockerでも動かせる。MITライセンスで公開。",
+    "category": "音楽・音声作成",
+    "tags": [
+      "音声合成",
+      "TTS",
+      "ボイスクローン",
+      "WebUI",
+      "Python",
+      "MIT"
+    ],
+    "addedAt": "2026-12-23",
+    "checkedAt": "2026-12-23",
+    "environmentVersion": 1,
+    "requirementsStatus": "documented",
+    "environmentDisplay": "compact",
+    "environment": [
+      {
+        "key": "platform",
+        "value": "Windows 10以降、Linux、macOS",
+        "scope": "basic",
+        "level": "required",
+        "status": "documented",
+        "label": "OS・CPU",
+        "group": "requirements",
+        "order": 0,
+        "stateLabel": "",
+        "scopeLabel": "",
+        "levelLabel": ""
+      },
+      {
+        "key": "gpu",
+        "value": "NVIDIAのGPU（CUDA 11.8〜12.8で動作確認）。Apple SiliconやCPUでも動く。Macで学習する場合はCPUが推奨されている",
+        "scope": "basic",
+        "level": "recommended",
+        "status": "documented",
+        "label": "GPU",
+        "group": "requirements",
+        "order": 14,
+        "stateLabel": "",
+        "scopeLabel": "",
+        "levelLabel": ""
+      },
+      {
+        "key": "runtime",
+        "value": "手動で導入する場合はPython 3.9〜3.12。Windowsの統合パッケージでは不要",
+        "scope": "手動での導入",
+        "level": "required",
+        "status": "documented",
+        "label": "実行環境",
+        "group": "requirements",
+        "order": 6,
+        "stateLabel": "",
+        "scopeLabel": "",
+        "levelLabel": ""
+      },
+      {
+        "key": "dependencies",
+        "value": "手動で導入する場合はFFmpegが必要",
+        "scope": "手動での導入",
+        "level": "required",
+        "status": "documented",
+        "label": "必要ソフト",
+        "group": "requirements",
+        "order": 7,
+        "stateLabel": "",
+        "scopeLabel": "",
+        "levelLabel": ""
+      },
+      {
+        "key": "usage",
+        "value": "python webui.py で学習用の画面、python GPT_SoVITS/inference_webui.py で読み上げ用の画面を開く。統合パッケージではgo-webui.batを実行する",
+        "scope": "basic",
+        "level": "info",
+        "status": "documented",
+        "label": "参照方法",
+        "group": "usage",
+        "order": 20,
+        "stateLabel": "",
+        "scopeLabel": "",
+        "levelLabel": ""
+      }
+    ],
+    "related": [],
+    "sources": [
+      {
+        "label": "公式README",
+        "url": "https://github.com/bilibili/GPT-SoVITS/blob/main/README.md"
+      },
+      {
+        "label": "公式README（日本語）",
+        "url": "https://github.com/bilibili/GPT-SoVITS/blob/main/docs/ja/README.md"
+      },
+      {
+        "label": "MITライセンス",
+        "url": "https://github.com/bilibili/GPT-SoVITS/blob/main/LICENSE"
+      }
+    ],
+    "presentation": {
+      "groups": [
+        {
+          "key": "requirements",
+          "label": "利用条件",
+          "rows": [
+            {
+              "key": "platform",
+              "value": "Windows 10以降、Linux、macOS",
+              "scope": "basic",
+              "level": "required",
+              "status": "documented",
+              "label": "OS・CPU",
+              "group": "requirements",
+              "order": 0,
+              "stateLabel": "",
+              "scopeLabel": "",
+              "levelLabel": ""
+            },
+            {
+              "key": "gpu",
+              "value": "NVIDIAのGPU（CUDA 11.8〜12.8で動作確認）。Apple SiliconやCPUでも動く。Macで学習する場合はCPUが推奨されている",
+              "scope": "basic",
+              "level": "recommended",
+              "status": "documented",
+              "label": "GPU",
+              "group": "requirements",
+              "order": 14,
+              "stateLabel": "",
+              "scopeLabel": "",
+              "levelLabel": ""
+            },
+            {
+              "key": "runtime",
+              "value": "手動で導入する場合はPython 3.9〜3.12。Windowsの統合パッケージでは不要",
+              "scope": "手動での導入",
+              "level": "required",
+              "status": "documented",
+              "label": "実行環境",
+              "group": "requirements",
+              "order": 6,
+              "stateLabel": "",
+              "scopeLabel": "",
+              "levelLabel": ""
+            },
+            {
+              "key": "dependencies",
+              "value": "手動で導入する場合はFFmpegが必要",
+              "scope": "手動での導入",
+              "level": "required",
+              "status": "documented",
+              "label": "必要ソフト",
+              "group": "requirements",
+              "order": 7,
+              "stateLabel": "",
+              "scopeLabel": "",
+              "levelLabel": ""
+            }
+          ]
+        },
+        {
+          "key": "usage",
+          "label": "利用方法",
+          "rows": [
+            {
+              "key": "usage",
+              "value": "python webui.py で学習用の画面、python GPT_SoVITS/inference_webui.py で読み上げ用の画面を開く。統合パッケージではgo-webui.batを実行する",
+              "scope": "basic",
+              "level": "info",
+              "status": "documented",
+              "label": "参照方法",
+              "group": "usage",
+              "order": 20,
+              "stateLabel": "",
+              "scopeLabel": "",
+              "levelLabel": ""
+            }
+          ]
+        }
+      ],
+      "overview": {
+        "label": "利用条件",
+        "value": "OS・CPU：Windows 10以降、Linux、macOS",
+        "lines": [
+          "OS・CPU：Windows 10以降、Linux、macOS"
+        ],
+        "remaining": 3
+      }
+    }
   }
 ];
