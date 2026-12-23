@@ -8795,5 +8795,210 @@ window.PROJECTS = [
         "remaining": 3
       }
     }
+  },
+  {
+    "name": "HitoBench — AIが書く日本語の自然さを人がブラインド採点するベンチマーク",
+    "url": "https://github.com/yayugu/hito-bench",
+    "summary": "LLMに小説や翻訳などのお題を出し、モデル名を伏せた回答を人が読んで、日本語の表現力と自然さを採点するベンチマーク。結果は公開サイトで比べられる。",
+    "description": "HitoBenchは、LLMが書く日本語の表現力と自然さを、人が読んで採点するベンチマーク。作者は、LLMは自分の表現の不自然さに気付けないため人が判定するとしている。コーディング、数学、論理的思考は他のベンチマークで測られているとして、なるべく扱わない。\nお題はプロットからの小説の執筆、ショートショート、ゲームの雰囲気を生かした歴史の紹介、技術的な英文の翻訳と要約の5つ。採点画面は同じお題への回答をモデル名を伏せて並べ替え、1件ずつ表示する。英文の翻訳だけは採点の方法が定型化したため、LLMが採点している。対象はOpenRouterでよく使われているモデルなどで、公開サイトでは100点満点の総合点、お題ごとの点、1問あたりの推定コストとの比較をグラフで見られる。\n公開している採点結果は作者1人の好みによる。リポジトリを使えば自分で回答を生成して採点でき、作者は5モデルほどで十分としている。ライセンスは明記されていない。",
+    "category": "AIモデル活用",
+    "tags": [
+      "LLM評価",
+      "ベンチマーク",
+      "日本語",
+      "ブラインド評価",
+      "TypeScript"
+    ],
+    "addedAt": "2026-12-23",
+    "checkedAt": "2026-12-23",
+    "environmentVersion": 1,
+    "requirementsStatus": "documented",
+    "environmentDisplay": "compact",
+    "environment": [
+      {
+        "key": "browser",
+        "value": "結果を見るだけならブラウザで公開サイトを開けばよい",
+        "scope": "basic",
+        "level": "required",
+        "status": "documented",
+        "label": "ブラウザ",
+        "group": "requirements",
+        "order": 3,
+        "stateLabel": "",
+        "scopeLabel": "",
+        "levelLabel": ""
+      },
+      {
+        "key": "runtime",
+        "value": "自分で採点する場合はBunが必要",
+        "scope": "自分で採点する場合",
+        "level": "required",
+        "status": "documented",
+        "label": "実行環境",
+        "group": "requirements",
+        "order": 6,
+        "stateLabel": "",
+        "scopeLabel": "",
+        "levelLabel": ""
+      },
+      {
+        "key": "api",
+        "value": "自分で採点する場合、回答の生成にOpenRouterなどのAPIキーが必要。LLMによる採点の認証は作者の環境向けで、使うときは修正が要る",
+        "scope": "自分で採点する場合",
+        "level": "required",
+        "status": "documented",
+        "label": "接続条件",
+        "group": "requirements",
+        "order": 8,
+        "stateLabel": "",
+        "scopeLabel": "",
+        "levelLabel": ""
+      },
+      {
+        "key": "usage",
+        "value": "結果は公開サイトで見られる。自分で採点する場合は bun run generate で回答を生成し、bun run serve で採点画面を開く",
+        "scope": "basic",
+        "level": "info",
+        "status": "documented",
+        "label": "参照方法",
+        "group": "usage",
+        "order": 20,
+        "stateLabel": "",
+        "scopeLabel": "",
+        "levelLabel": ""
+      },
+      {
+        "key": "license",
+        "value": "LICENSEファイルはなく、ライセンスは明記されていない",
+        "scope": "basic",
+        "level": "info",
+        "status": "documented",
+        "label": "ライセンス",
+        "group": "licenses",
+        "order": 22,
+        "stateLabel": "",
+        "scopeLabel": "",
+        "levelLabel": ""
+      }
+    ],
+    "related": [
+      {
+        "label": "手元のローカルLLMの性能や回答の傾向を調べたい",
+        "url": "https://github.com/isichan-ai/local-model-diagnosis"
+      }
+    ],
+    "sources": [
+      {
+        "label": "公式README",
+        "url": "https://github.com/yayugu/hito-bench/blob/main/README.md"
+      },
+      {
+        "label": "結果の公開サイト",
+        "url": "https://yayugu.github.io/hito-bench/"
+      },
+      {
+        "label": "モデルの設定（benchmark.yaml）",
+        "url": "https://github.com/yayugu/hito-bench/blob/main/benchmark.yaml"
+      },
+      {
+        "label": "お題の一覧（problems）",
+        "url": "https://github.com/yayugu/hito-bench/tree/main/problems"
+      }
+    ],
+    "presentation": {
+      "groups": [
+        {
+          "key": "requirements",
+          "label": "利用条件",
+          "rows": [
+            {
+              "key": "browser",
+              "value": "結果を見るだけならブラウザで公開サイトを開けばよい",
+              "scope": "basic",
+              "level": "required",
+              "status": "documented",
+              "label": "ブラウザ",
+              "group": "requirements",
+              "order": 3,
+              "stateLabel": "",
+              "scopeLabel": "",
+              "levelLabel": ""
+            },
+            {
+              "key": "runtime",
+              "value": "自分で採点する場合はBunが必要",
+              "scope": "自分で採点する場合",
+              "level": "required",
+              "status": "documented",
+              "label": "実行環境",
+              "group": "requirements",
+              "order": 6,
+              "stateLabel": "",
+              "scopeLabel": "",
+              "levelLabel": ""
+            },
+            {
+              "key": "api",
+              "value": "自分で採点する場合、回答の生成にOpenRouterなどのAPIキーが必要。LLMによる採点の認証は作者の環境向けで、使うときは修正が要る",
+              "scope": "自分で採点する場合",
+              "level": "required",
+              "status": "documented",
+              "label": "接続条件",
+              "group": "requirements",
+              "order": 8,
+              "stateLabel": "",
+              "scopeLabel": "",
+              "levelLabel": ""
+            }
+          ]
+        },
+        {
+          "key": "usage",
+          "label": "利用方法",
+          "rows": [
+            {
+              "key": "usage",
+              "value": "結果は公開サイトで見られる。自分で採点する場合は bun run generate で回答を生成し、bun run serve で採点画面を開く",
+              "scope": "basic",
+              "level": "info",
+              "status": "documented",
+              "label": "参照方法",
+              "group": "usage",
+              "order": 20,
+              "stateLabel": "",
+              "scopeLabel": "",
+              "levelLabel": ""
+            }
+          ]
+        },
+        {
+          "key": "licenses",
+          "label": "ライセンス",
+          "rows": [
+            {
+              "key": "license",
+              "value": "LICENSEファイルはなく、ライセンスは明記されていない",
+              "scope": "basic",
+              "level": "info",
+              "status": "documented",
+              "label": "ライセンス",
+              "group": "licenses",
+              "order": 22,
+              "stateLabel": "",
+              "scopeLabel": "",
+              "levelLabel": ""
+            }
+          ]
+        }
+      ],
+      "overview": {
+        "label": "利用条件",
+        "value": "ブラウザ：結果を見るだけならブラウザで公開サイトを開けばよい",
+        "lines": [
+          "ブラウザ：結果を見るだけならブラウザで公開サイトを開けばよい"
+        ],
+        "remaining": 2
+      }
+    }
   }
 ];
