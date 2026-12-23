@@ -8488,5 +8488,121 @@ window.PROJECTS = [
         "remaining": 1
       }
     }
+  },
+  {
+    "name": "Awesome Native macOS Apps — Electronを使わないMacアプリの一覧",
+    "url": "https://github.com/open-saas-directory/awesome-native-macosx-apps",
+    "summary": "SwiftUIやAppKitなどmacOSのフレームワークで作られたMacアプリを、用途別に紹介する一覧。ElectronのアプリやWebページを包んだだけのアプリは載せていない。",
+    "description": "Awesome Native macOS AppsはMac向けのネイティブアプリを集めたGitHub上の一覧。SwiftUIやAppKitなどmacOSのフレームワークで、SwiftかObjective-Cを使って作られたアプリだけを載せ、ElectronのアプリやWebページを包んだだけのアプリは対象外にしている。Macアプリの紹介サイトMacNativeが運営している。\nクリップボード管理、ウィンドウ管理、メニューバー、Markdownエディター、ターミナル、パスワード管理など31の分類に、約230のアプリがアイコンと短い説明つきで並ぶ。各アプリには無料、有料、フリーミアム、オープンソースといった区分が付いている。Macを初めて使う人に勧める6つのアプリをまとめた欄もある。\nインストール済みのアプリからElectronで作られたものを探すシェルスクリプト（find-electron-apps-macos.sh）も同梱している。/Applicationsを調べ、見つかったアプリの名前、容量、バージョンを表示する。冒頭の注目枠はMacNativeの有料プランに含まれる広告枠で、ほかの掲載と同じくネイティブアプリに限られる。ライセンスはLICENSEファイルではMIT、READMEではCC0と書かれている。",
+    "category": "PC環境管理",
+    "tags": [
+      "macOS",
+      "ネイティブアプリ",
+      "アプリ一覧",
+      "Electron",
+      "Swift"
+    ],
+    "addedAt": "2026-12-23",
+    "checkedAt": "2026-12-23",
+    "environmentVersion": 1,
+    "requirementsStatus": "documented",
+    "environmentDisplay": "compact",
+    "environment": [
+      {
+        "key": "platform",
+        "value": "macOS。一覧のアプリと同梱のスクリプトはMac向け",
+        "scope": "basic",
+        "level": "required",
+        "status": "documented",
+        "label": "OS・CPU",
+        "group": "requirements",
+        "order": 0,
+        "stateLabel": "",
+        "scopeLabel": "",
+        "levelLabel": ""
+      },
+      {
+        "key": "usage",
+        "value": "READMEで分類ごとに読める。運営元のmacnative.ioでも探せる",
+        "scope": "basic",
+        "level": "info",
+        "status": "documented",
+        "label": "参照方法",
+        "group": "usage",
+        "order": 20,
+        "stateLabel": "",
+        "scopeLabel": "",
+        "levelLabel": ""
+      }
+    ],
+    "related": [],
+    "sources": [
+      {
+        "label": "公式README",
+        "url": "https://github.com/open-saas-directory/awesome-native-macosx-apps/blob/main/README.md"
+      },
+      {
+        "label": "Electron検出スクリプトの説明（ELECTRON-DETECTOR.md）",
+        "url": "https://github.com/open-saas-directory/awesome-native-macosx-apps/blob/main/ELECTRON-DETECTOR.md"
+      },
+      {
+        "label": "掲載条件（CONTRIBUTING.md）",
+        "url": "https://github.com/open-saas-directory/awesome-native-macosx-apps/blob/main/CONTRIBUTING.md"
+      },
+      {
+        "label": "MITライセンス（LICENSE）",
+        "url": "https://github.com/open-saas-directory/awesome-native-macosx-apps/blob/main/LICENSE"
+      }
+    ],
+    "presentation": {
+      "groups": [
+        {
+          "key": "requirements",
+          "label": "利用条件",
+          "rows": [
+            {
+              "key": "platform",
+              "value": "macOS。一覧のアプリと同梱のスクリプトはMac向け",
+              "scope": "basic",
+              "level": "required",
+              "status": "documented",
+              "label": "OS・CPU",
+              "group": "requirements",
+              "order": 0,
+              "stateLabel": "",
+              "scopeLabel": "",
+              "levelLabel": ""
+            }
+          ]
+        },
+        {
+          "key": "usage",
+          "label": "利用方法",
+          "rows": [
+            {
+              "key": "usage",
+              "value": "READMEで分類ごとに読める。運営元のmacnative.ioでも探せる",
+              "scope": "basic",
+              "level": "info",
+              "status": "documented",
+              "label": "参照方法",
+              "group": "usage",
+              "order": 20,
+              "stateLabel": "",
+              "scopeLabel": "",
+              "levelLabel": ""
+            }
+          ]
+        }
+      ],
+      "overview": {
+        "label": "利用条件",
+        "value": "OS・CPU：macOS。一覧のアプリと同梱のスクリプトはMac向け",
+        "lines": [
+          "OS・CPU：macOS。一覧のアプリと同梱のスクリプトはMac向け"
+        ],
+        "remaining": 0
+      }
+    }
   }
 ];
